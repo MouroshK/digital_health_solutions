@@ -1,0 +1,23 @@
+{
+  "HOSP-001": {
+    "name": "Nairobi National Hospital",
+    "tier": "Level 6",
+    "location": "Nairobi",
+    "dialysisMachinesCount": 5,
+    "oncologyBeds": 25
+  },
+  "HOSP-002": {
+    "name": "Kisumu County Referral Hospital",
+    "tier": "Level 5",
+    "location": "Kisumu",
+    "dialysisMachinesCount": 2,
+    "oncologyBeds": 5
+  },
+  "HOSP-003": {
+    "name": "Mombasa Medical Center",
+    "tier": "Level 4",
+    "location": "Mombasa",
+    "dialysisMachinesCount": 1,
+    "oncologyBeds": 0
+  }
+}

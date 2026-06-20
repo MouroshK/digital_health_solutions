@@ -1,0 +1,229 @@
+[
+  {
+    "eventId": "a98c0a67-ac84-4cb2-9ced-bdfc28cda9cf",
+    "timestamp": "2026-06-19T15:21:18.938Z",
+    "action": "CONSENT_REQUESTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "facilityId": "Nairobi National Hospital",
+      "sessionId": "215aaebc-ac3a-4ac2-a557-8dc6b68f579b"
+    }
+  },
+  {
+    "eventId": "d92851b9-ac7a-4390-9bf6-52ecf6a67c15",
+    "timestamp": "2026-06-19T15:21:58.133Z",
+    "action": "ACCESS_GRANTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "sessionId": "215aaebc-ac3a-4ac2-a557-8dc6b68f579b"
+    }
+  },
+  {
+    "eventId": "9139b452-f20e-45c4-90b5-f18b48129cc5",
+    "timestamp": "2026-06-19T15:21:58.153Z",
+    "action": "CLINICAL_RECORDS_READ",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "facilityId": "Nairobi National Hospital"
+    }
+  },
+  {
+    "eventId": "e0be7e90-0b45-402f-8e3e-76abb77ed289",
+    "timestamp": "2026-06-19T15:22:11.513Z",
+    "action": "CONSENT_REQUESTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "facilityId": "Nairobi National Hospital",
+      "sessionId": "e440d789-8a12-493a-985d-404c88ab5793"
+    }
+  },
+  {
+    "eventId": "556df9e8-1295-4e82-a92f-c240952ae8bc",
+    "timestamp": "2026-06-19T15:22:27.570Z",
+    "action": "ACCESS_GRANTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "sessionId": "e440d789-8a12-493a-985d-404c88ab5793"
+    }
+  },
+  {
+    "eventId": "ba533ea1-0abb-49b4-8684-ae7e2c7166d2",
+    "timestamp": "2026-06-19T15:22:27.585Z",
+    "action": "CLINICAL_RECORDS_READ",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "facilityId": "Nairobi National Hospital"
+    }
+  },
+  {
+    "eventId": "4c170a98-d60f-48e2-a33f-143986a929f3",
+    "timestamp": "2026-06-19T15:22:32.471Z",
+    "action": "REVOCATION_PURGE",
+    "actor": "SOVEREIGN_PATIENT",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "targetSessionId": "ALL_ACTIVE"
+    }
+  },
+  {
+    "eventId": "96210208-3d20-4783-a41a-a00c17c16f15",
+    "timestamp": "2026-06-19T15:48:46.465Z",
+    "action": "CONSENT_REQUESTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "facilityId": "Nairobi National Hospital",
+      "sessionId": "198da662-5396-4863-bf0a-a29a898aa838"
+    }
+  },
+  {
+    "eventId": "79e59b54-e0ac-4e41-afa3-b60ced1d755b",
+    "timestamp": "2026-06-19T15:49:13.167Z",
+    "action": "CONSENT_REQUESTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "facilityId": "Nairobi National Hospital",
+      "sessionId": "1ea3741a-ff83-4c29-adbd-97f9fe6adc17"
+    }
+  },
+  {
+    "eventId": "d570c366-b459-45ac-b7ba-0896a363596e",
+    "timestamp": "2026-06-19T15:49:48.043Z",
+    "action": "ACCESS_GRANTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "sessionId": "1ea3741a-ff83-4c29-adbd-97f9fe6adc17"
+    }
+  },
+  {
+    "eventId": "07c5b97f-dec7-4529-a6bf-f6f45eb532dc",
+    "timestamp": "2026-06-19T15:49:48.096Z",
+    "action": "CLINICAL_RECORDS_READ",
+    "actor": "VERIFIED_PRACTITIONER",
+    "details": {
+      "patientId": "sha256-mockpatient778899"
+    }
+  },
+  {
+    "eventId": "bc0872c7-cf03-4da4-b1b0-599684322180",
+    "timestamp": "2026-06-19T16:12:53.598Z",
+    "action": "REVOCATION_PURGE",
+    "actor": "SOVEREIGN_PATIENT",
+    "details": {
+      "patientId": "sha256-mockpatient778899"
+    }
+  },
+  {
+    "eventId": "bf859cdb-6ae2-46b5-aa08-86fe97b3014b",
+    "timestamp": "2026-06-19T16:12:56.005Z",
+    "action": "CLINICAL_RECORDS_READ",
+    "actor": "SOVEREIGN_PATIENT",
+    "details": {
+      "patientId": "sha256-mockpatient778899"
+    }
+  },
+  {
+    "eventId": "5fa68333-3a39-46b8-9b92-ffc395be15e7",
+    "timestamp": "2026-06-19T16:13:53.693Z",
+    "action": "CONSENT_REQUESTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "facilityId": "Nairobi National Hospital",
+      "sessionId": "0b76c40c-b7b5-4c15-9253-e9db68697fc9"
+    }
+  },
+  {
+    "eventId": "564c73e6-a10f-4568-8d5b-5aac9b84dcf6",
+    "timestamp": "2026-06-19T16:14:19.587Z",
+    "action": "ACCESS_GRANTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "patientId": "sha256-mockpatient778899",
+      "sessionId": "0b76c40c-b7b5-4c15-9253-e9db68697fc9"
+    }
+  },
+  {
+    "eventId": "63ac2aa0-2e95-4149-af7b-40c430c6c28c",
+    "timestamp": "2026-06-19T16:14:19.614Z",
+    "action": "CLINICAL_RECORDS_READ",
+    "actor": "VERIFIED_PRACTITIONER",
+    "details": {
+      "patientId": "sha256-mockpatient778899"
+    }
+  },
+  {
+    "eventId": "63bf15fd-3691-42e4-879e-45e6f39ddda7",
+    "timestamp": "2026-06-19T16:16:52.747Z",
+    "action": "REVOCATION_PURGE",
+    "actor": "SOVEREIGN_PATIENT",
+    "details": {
+      "patientId": "sha256-mockpatient778899"
+    }
+  },
+  {
+    "eventId": "1430f624-466a-4241-84b8-94ac090ed5e8",
+    "timestamp": "2026-06-20T08:27:53.678Z",
+    "action": "CONSENT_REQUESTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "walletIdentity": "0x71C99B75A9D34a1234567890ABCDEF1234567890",
+      "facilityId": "Nairobi National Hospital"
+    }
+  },
+  {
+    "eventId": "674628c6-415b-44b4-9657-5157ebb85e37",
+    "timestamp": "2026-06-20T08:28:30.840Z",
+    "action": "ACCESS_GRANTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "walletIdentity": "0x71C99B75A9D34a1234567890ABCDEF1234567890"
+    }
+  },
+  {
+    "eventId": "5dacea41-ab6b-4936-a74f-9f6496161e25",
+    "timestamp": "2026-06-20T08:34:07.012Z",
+    "action": "CONSENT_REQUESTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "walletIdentity": "0x71C99B75A9D34a1234567890ABCDEF1234567890",
+      "facilityId": "Nairobi National Hospital"
+    }
+  },
+  {
+    "eventId": "7d9b3b09-a096-47d0-9cdc-9e1f125b2802",
+    "timestamp": "2026-06-20T08:34:32.486Z",
+    "action": "ACCESS_GRANTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "walletIdentity": "0x71C99B75A9D34a1234567890ABCDEF1234567890"
+    }
+  },
+  {
+    "eventId": "40dbab37-4ef3-4101-87ea-b64030259112",
+    "timestamp": "2026-06-20T08:49:04.352Z",
+    "action": "CONSENT_REQUESTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "walletIdentity": "0x71C99B75A9D34a1234567890ABCDEF1234567890",
+      "facilityId": "Nairobi National Hospital"
+    }
+  },
+  {
+    "eventId": "d8f78694-5417-40a7-828f-d88076f405d0",
+    "timestamp": "2026-06-20T08:49:17.324Z",
+    "action": "ACCESS_GRANTED",
+    "actor": "KMPDC-A9402",
+    "details": {
+      "walletIdentity": "0x71C99B75A9D34a1234567890ABCDEF1234567890"
+    }
+  }
+]

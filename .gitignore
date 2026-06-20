@@ -1,0 +1,19 @@
+# Block local environment node engines
+node_modules/
+
+# Block compiled production distribution items
+frontend/dist/
+frontend/build/
+
+# Block environment variables and credentials
+.env
+.env.local
+
+# Block highly dynamic local mock database files
+backend/data/sessions.json
+backend/data/claims_ledger.json
+
+# Block standard operating system system settings
+.vscode/
+.DS_Store
+Thumbs.db

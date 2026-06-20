@@ -1,0 +1,50 @@
+{
+  "0x71C99B75A9D34a1234567890ABCDEF1234567890": [
+    {
+      "recordId": "rec-parent-adult-2026",
+      "timestamp": "2026-06-20T09:15:00Z",
+      "epoch": "Adult",
+      "facility": "Nairobi National Hospital",
+      "practitioner": "Dr. J. Omondi (KMPDC-A9402)",
+      "encounterType": "Outpatient",
+      "vitals": { "bloodPressure": "145/95", "temperatureCelsius": 37.0 },
+      "diagnoses": ["Stage 1 Hypertension", "High Genetic Oncological Marker Susceptibility"],
+      "clinicalReport": "Adult presenting with recurring elevated blood pressure. Family history notes high prevalence of oncology factors.",
+      "doctorAdvice": "Begin sodium-restricted diet. Return for specialized screening in 14 days.",
+      "adverseReactions": {
+        "reportedAt": "2026-06-20T11:00:00Z",
+        "symptom": "Severe dizziness and skin rash after taking prescribed anti-hypertensive medication.",
+        "status": "ALERT_UNRESOLVED"
+      },
+      "linkedBeneficiaries": ["0x71C99B75A9D34a1234567890ABCDEF1234567890-CHILD-01"]
+    }
+  ],
+  "0x71C99B75A9D34a1234567890ABCDEF1234567890-CHILD-01": [
+    {
+      "recordId": "rec-child-prenatal-2022",
+      "timestamp": "2022-04-10T08:00:00Z",
+      "epoch": "Conception_Prenatal",
+      "facility": "Pumwani Maternity Hospital",
+      "practitioner": "Dr. E. Mwangi (KMPDC-A2011)",
+      "encounterType": "Outpatient",
+      "diagnoses": ["Healthy Gestational Development"],
+      "clinicalReport": "Routine 2nd trimester evaluation captured under master guardian file tracking. Fetal growth matching milestones.",
+      "doctorAdvice": "Continue routine maternal prenatal supplementation.",
+      "adverseReactions": null
+    },
+    {
+      "recordId": "rec-child-pediatric-2026",
+      "timestamp": "2026-03-15T10:00:00Z",
+      "epoch": "Pediatric_Milestone",
+      "facility": "Nairobi National Hospital",
+      "practitioner": "Dr. A. Khan (KMPDC-A3145)",
+      "encounterType": "Outpatient",
+      "vitals": { "weightKg": 14.2, "temperatureCelsius": 38.5 },
+      "diagnoses": ["Acute Tonsillitis", "Mild Dehydration"],
+      "clinicalReport": "Child presents with high fever and inflamed tonsils. Swallowing is painful.",
+      "doctorAdvice": "Administer pediatric paracetamol, encourage warm fluids, rest for 5 days.",
+      "adverseReactions": null
+    }
+  ]
+}
+

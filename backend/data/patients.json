@@ -1,0 +1,194 @@
+{
+  "0x71C99B75A9D34a1234567890ABCDEF1234567890": {
+    "metadata": {
+      "name": "John Kamau (Principal)",
+      "kraIncome": 65000,
+      "location": "Kisumu",
+      "age": 44
+    },
+    "visits": [
+      {
+        "visitId": "CLM-324703",
+        "timestamp": "2026-06-20T10:28:56.678Z",
+        "hospitalId": "HOSP-001",
+        "doctorLicense": "KMPDC-A9402",
+        "procedures": [
+          "BP_MONITORING"
+        ],
+        "fhirBiomarkers": {
+          "claimsStatus": "APPROVED_PAYMENT_INITIATED"
+        },
+        "diagnoses": [
+          "Processing Complete"
+        ],
+        "prescription": [
+          "Standard Therapeutic Matrix"
+        ],
+        "costKsh": 500,
+        "adverseEvent": null
+      },
+      {
+        "visitId": "v-p-1",
+        "timestamp": "2024-01-10T09:00:00Z",
+        "hospitalId": "HOSP-002",
+        "doctorLicense": "KMPDC-A9402",
+        "procedures": [
+          "CONSULTATION",
+          "BP_MONITORING"
+        ],
+        "fhirBiomarkers": {
+          "bloodPressure": "138/88",
+          "glucose": 5.6
+        },
+        "diagnoses": [
+          "Pre-Hypertension"
+        ],
+        "prescription": [
+          "Lifestyle modifications"
+        ],
+        "costKsh": 2500,
+        "adverseEvent": null
+      },
+      {
+        "visitId": "v-p-2",
+        "timestamp": "2024-03-12T10:30:00Z",
+        "hospitalId": "HOSP-002",
+        "doctorLicense": "KMPDC-A9402",
+        "procedures": [
+          "CONSULTATION",
+          "LAB_LIPID_PANEL"
+        ],
+        "fhirBiomarkers": {
+          "bloodPressure": "142/92",
+          "cholesterol": 6.1
+        },
+        "diagnoses": [
+          "Stage 1 Hypertension"
+        ],
+        "prescription": [
+          "Amlodipine 5mg"
+        ],
+        "costKsh": 4500,
+        "adverseEvent": null
+      },
+      {
+        "visitId": "v-p-3",
+        "timestamp": "2024-06-15T08:15:00Z",
+        "hospitalId": "HOSP-001",
+        "doctorLicense": "KMPDC-A9402",
+        "procedures": [
+          "CONSULTATION",
+          "DIALYSIS_SESSION"
+        ],
+        "fhirBiomarkers": {
+          "bloodPressure": "145/95",
+          "egfr": 58
+        },
+        "diagnoses": [
+          "Hypertension Stage 1",
+          "Chronic Kidney Disease Stage 2"
+        ],
+        "prescription": [
+          "Amlodipine 10mg"
+        ],
+        "costKsh": 12000,
+        "adverseEvent": "Severe dizziness noted post-visit"
+      }
+    ]
+  },
+  "0x71C99B75A9D34a1234567890ABCDEF1234567890-CHILD-01": {
+    "metadata": {
+      "name": "Baby Kamau (Dependent)",
+      "kraIncome": 0,
+      "location": "Kisumu",
+      "age": 4
+    },
+    "visits": [
+      {
+        "visitId": "CLM-A7D263",
+        "timestamp": "2026-06-20T10:24:28.849Z",
+        "hospitalId": "HOSP-001",
+        "doctorLicense": "KMPDC-A9402",
+        "procedures": [
+          "LAB_LIPID_PANEL"
+        ],
+        "fhirBiomarkers": {
+          "claimsStatus": "APPROVED_PAYMENT_INITIATED"
+        },
+        "diagnoses": [
+          "Processing Complete"
+        ],
+        "prescription": [
+          "Standard Therapeutic Matrix"
+        ],
+        "costKsh": 3000,
+        "adverseEvent": null
+      },
+      {
+        "visitId": "CLM-5DED61",
+        "timestamp": "2026-06-20T10:19:24.875Z",
+        "hospitalId": "HOSP-001",
+        "doctorLicense": "KMPDC-A9402",
+        "procedures": [
+          "CONSULTATION",
+          "LAB_LIPID_PANEL"
+        ],
+        "fhirBiomarkers": {
+          "claimsStatus": "APPROVED_PAYMENT_INITIATED"
+        },
+        "diagnoses": [
+          "Processing Complete"
+        ],
+        "prescription": [
+          "Standard Therapeutic Matrix"
+        ],
+        "costKsh": 4500,
+        "adverseEvent": null
+      },
+      {
+        "visitId": "v-c-1",
+        "timestamp": "2025-02-10T11:00:00Z",
+        "hospitalId": "HOSP-002",
+        "doctorLicense": "KMPDC-A3145",
+        "procedures": [
+          "PEDIATRIC_CONSULTATION",
+          "BCG_VACCINE"
+        ],
+        "fhirBiomarkers": {
+          "weightKg": 12.1,
+          "temp": 36.8
+        },
+        "diagnoses": [
+          "Healthy Child Evaluation"
+        ],
+        "prescription": [
+          "Vitamin A Supp"
+        ],
+        "costKsh": 1500,
+        "adverseEvent": null
+      },
+      {
+        "visitId": "v-c-2",
+        "timestamp": "2026-03-15T09:00:00Z",
+        "hospitalId": "HOSP-001",
+        "doctorLicense": "KMPDC-A3145",
+        "procedures": [
+          "PEDIATRIC_CONSULTATION",
+          "LAB_BLOOD_CULTURE"
+        ],
+        "fhirBiomarkers": {
+          "weightKg": 14.2,
+          "temp": 38.9
+        },
+        "diagnoses": [
+          "Acute Tonsillitis"
+        ],
+        "prescription": [
+          "Amoxicillin Syrup"
+        ],
+        "costKsh": 3800,
+        "adverseEvent": "100000"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "KMPDC-A9402": { "name": "Dr. Joseph Omondi", "specialty": "Cardiology", "status": "ACTIVE" },
+  "KMPDC-A2011": { "name": "Dr. Esther Mwangi", "specialty": "Obstetrics/Gynecology", "status": "ACTIVE" },
+  "KMPDC-A3145": { "name": "Dr. Amina Khan", "specialty": "Pediatrics", "status": "ACTIVE" }
+}
