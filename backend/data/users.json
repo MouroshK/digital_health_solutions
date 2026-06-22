@@ -1,23 +1,13 @@
 {
-  "0x71C99B75A9D34a1234567890ABCDEF1234567890": {
-    "password": "password123",
-    "role": "patient",
-    "name": "John Kamau"
-  },
   "KMPDC-A9402": {
     "password": "doctorpassword",
     "role": "doctor",
     "name": "Dr. Joseph Omondi"
   },
-  "HOSP-001": {
-    "password": "hospitalpassword",
-    "role": "hospital",
-    "name": "Nairobi National Hospital"
-  },
-  "NATIONAL-GOV": {
-    "password": "secureaudit2026",
-    "role": "national",
-    "name": "SHA National Audit Board"
+  "0x71C99B75A9D34a1234567890ABCDEF1234567890": {
+    "password": "password123",
+    "role": "patient",
+    "name": "John Kamau"
   }
 }
 
